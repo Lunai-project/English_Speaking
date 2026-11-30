@@ -1,0 +1,15 @@
+{
+  "name": "English Speaking Tracker",
+  "short_name": "English Tracker",
+  "description": "AJ Classes — track Reading, Listening and Conversation practice and class attendance.",
+  "lang": "en",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F7FB",
+  "theme_color": "#F5F7FB",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

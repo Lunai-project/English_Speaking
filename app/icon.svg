@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="116" fill="#A7F542"/>
+  <path d="M100 214 256 146l156 68-156 68z" fill="#1A2E05"/>
+  <path d="M170 252v58c0 27 39 48 86 48s86-21 86-48v-58l-86 38z" fill="#1A2E05" opacity=".88"/>
+  <path d="M398 220v78" stroke="#F7AF2F" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="398" cy="306" r="16" fill="#F7AF2F"/>
+  <text x="256" y="446" text-anchor="middle" font-family="-apple-system, Inter, Arial, sans-serif" font-weight="800" font-size="68" fill="#1A2E05">AJ</text>
+</svg>

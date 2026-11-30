@@ -1,0 +1,51 @@
+# English Speaking Tracker
+
+A mobile-first study tracker for the AJ Classes spoken-English course. Students track Reading, Listening and Conversation practice, log study time, and mark class attendance. It works offline and is built to be packaged as an Android APK.
+
+## Features
+
+- **Today:** today's progress as one line split by material (R.M · L.M · C.P.M), a ring for each material, and per-material timers.
+- **Reader:** Level 1 reading stories built into the app. Read a story, tap *I've read it once*, and repeat 10 times to finish the day.
+- **Tracker:** Level → Reading / Listening / Conversation → Day 01–10 → items 01–10, the same layout as the paper tracker sheet. Levels 2–5 stay locked until the previous level is complete and its programme has been added.
+- **Attendance:** monthly calendar (present / absent / studied) plus a yearly overview.
+- **Guide:** a time calculator (days = 100 hrs ÷ daily time) and study tips.
+- **Profile:** a progress dashboard with stats, a study-history line chart, level progress, a profile photo and a System / Light / Dark switch.
+- **Locked daily time:** chosen once at setup. Changing it needs a full reset.
+- **Offline PWA:** data stays on the device (localStorage), with JSON backup and restore.
+
+## Course model
+
+5 levels × 10 days = 50 days at 2 hrs/day = **100 hrs**.
+Daily split: Reading 20 min · Listening 80 min · Conversation 20 min (1 : 4 : 1).
+
+## Tech stack
+
+Plain HTML, CSS and vanilla JavaScript. There are no frameworks and no build step.
+A service worker and web manifest make it an installable PWA.
+Capacitor is planned for the Android APK.
+
+```
+app/
+  index.html     app shell
+  style.css      design tokens (brand #A7F542, buttons #F7AF2F), light + dark
+  app.js         all logic and views
+  content.js     course content (Level 1 reading stories)
+  sw.js          offline cache
+  manifest.json  PWA manifest
+  icon.svg       app icon
+```
+
+## Run locally
+
+```bash
+python -m http.server 3010 --directory app
+```
+
+Then open http://localhost:3010.
+
+## Adding a new level
+
+1. Add the level's content to `app/content.js`.
+2. Raise `LEVELS_AVAILABLE` in `app/app.js`.
+
+The level unlocks for students who have finished the previous level.

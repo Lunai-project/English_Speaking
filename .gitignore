@@ -1,0 +1,9 @@
+# Teacher's scanned source material — kept local, not published
+Resources/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
